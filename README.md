@@ -8,16 +8,18 @@ MATRIX brings search algorithms into a dynamic 3D environment where users can ex
 
 ---
 
-🎥 Project Demo
+---
+
+## 🎥 Project Demo
+
 Watch our project demonstration to explore the interactive 3D maze environment, search algorithms, and performance comparison features.
-▶️ Watch the Full Project Demo
 
-
-
-Uploading video.mp4…
-
+[▶️ Watch the Full Project Demo](https://drive.google.com/file/d/1_MbVS1yoP6dNijEqva6_tllY0CZZf7r8/view?usp=sharing)
 
 ---
+
+
+
 
 
 ## Project Preview
